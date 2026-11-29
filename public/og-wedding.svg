@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#761b2c"/><stop offset="1" stop-color="#380610"/></radialGradient>
+    <linearGradient id="gold"><stop stop-color="#f4dfa5"/><stop offset=".5" stop-color="#d4af37"/><stop offset="1" stop-color="#f4dfa5"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="28" y="28" width="1144" height="574" fill="none" stroke="#d4af37" stroke-opacity=".7"/>
+  <rect x="42" y="42" width="1116" height="546" fill="none" stroke="#d4af37" stroke-opacity=".35"/>
+  <g fill="url(#gold)" text-anchor="middle" font-family="serif">
+    <text x="600" y="158" font-size="29">A CELEBRATION OF LOVE</text>
+    <text x="600" y="270" font-size="70">Wedding Celebration</text>
+    <text x="600" y="378" font-size="64">Namrata  ♥  Nikhil</text>
+    <text x="600" y="462" font-size="29">Monday, 14 December 2026</text>
+  </g>
+  <path d="M470 526h260M510 544h180" stroke="#d4af37" stroke-opacity=".75"/>
+  <circle cx="600" cy="535" r="7" fill="#d4af37"/>
+</svg>
